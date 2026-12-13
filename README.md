@@ -7,6 +7,10 @@ A small Node.js agent that checks a price on a schedule and emails you when it c
 - The Finnhub and Resend API keys live in a [1Claw](https://1claw.co) vault, not in `.env` or the repo.
 - The only credentials on disk are the 1Claw agent ID and agent key (`ocv_...`). Both are scoped by a vault policy and can be revoked.
 
+![one check in Intents mode: 1Claw calls Finnhub with the key injected server-side](docs/demo.gif)
+
+Recorded from a real run (`vhs docs/demo.tape`).
+
 ## Modes
 
 | Mode | Requirement | How keys are used |
